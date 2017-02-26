@@ -21,3 +21,8 @@ struct str *amiheader_value (AMIPacket *pack, enum header_type type)
 ```
 This function will return string value if header is found or NULL.
 
+Similar function that looks for header value but by header name:
+```C
+struct str *amiheader_value_by_hdr_name (AMIPacket *pack, const char *header_name)
+```
+
