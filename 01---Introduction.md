@@ -7,7 +7,7 @@ More information about AMI:
 
 libamip provides API for creating and parsing AMI packets:
 
-* Create AMI packets
+* [Creating AMI packets](https://github.com/staskobzar/libamip/wiki/02-Create-AMI-packets)
 * Parsing AMI packets
 
 AMI packet is implemented as linked list of headers and represented as structure AMIPack:
