@@ -1,3 +1,4 @@
+### AMI header as structure
 To start creating AMI packet there is function 
 ```C 
 AMIPacket *amipack_init ()
@@ -26,3 +27,14 @@ Similar function that looks for header value but by header name:
 struct str *amiheader_value_by_hdr_name (AMIPacket *pack, const char *header_name)
 ```
 
+### To string
+To convert AMIPack to string, for example to send to Asterisk, there is function:
+```C
+struct str *amipack_to_str (AMIPacket *pack)
+```
+
+### Destroy packet
+To destroy AMIPack structure and free allocated memory, there is function:
+```C
+void amipack_destroy (AMIPacket *pack)
+```
