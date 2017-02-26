@@ -53,3 +53,9 @@ struct str {
   size_t  len;  /*!< String length. */
 };
 ```
+
+And two functions to create and destroy "struct str":
+```C
+struct str *str_set (const char *buf);
+void str_destroy (struct str *s);
+```
