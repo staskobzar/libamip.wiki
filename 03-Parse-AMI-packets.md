@@ -1,0 +1,1 @@
+libamip uses [re2c](http://re2c.org) lexer to generate fast and reliable AMI packet parsing functionality.
