@@ -45,3 +45,11 @@ AMI packet contains is of the following main types:
 - Event    (_AMI_EVENT_)
 - Response (_AMI_RESPONSE_)
 - Special type _AMI_UNKNOWN_ if anything else.
+
+Additionally, libamip uses structure to facilitate strings manipulation:
+```C
+struct str {
+  char    *buf; /*!< String buffer. */
+  size_t  len;  /*!< String length. */
+};
+```
