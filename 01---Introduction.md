@@ -8,7 +8,7 @@ More information about AMI:
 libamip provides API for creating and parsing AMI packets:
 
 * [Creating AMI packets](https://github.com/staskobzar/libamip/wiki/02-Create-AMI-packets)
-* Parsing AMI packets
+* [Parsing AMI packets](https://github.com/staskobzar/libamip/wiki/03-Parse-AMI-packets)
 
 AMI packet is implemented as linked list of headers and represented as structure AMIPack:
 ```C
@@ -41,7 +41,7 @@ typedef struct AMIHeader_ {
 ```
 
 AMI packet contains is of the following main types:
-- Action   (AMI_ACTION)
-- Event    (AMI_EVENT)
-- Response (AMI_RESPONSE)
-- Special type AMI_UNKNOWN if anything else.
+- Action   (_AMI_ACTION_)
+- Event    (_AMI_EVENT_)
+- Response (_AMI_RESPONSE_)
+- Special type _AMI_UNKNOWN_ if anything else.
