@@ -28,3 +28,20 @@ typedef struct AMIVer_ {
   unsigned short patch; /*!< patch */
 } AMIVer;
 ```
+
+### Command responses
+
+Asterisk puts command output to "Response" packet and makes it difficult and does not provide any particular flag where to start parsing command output. However, there is a flag where the output ends "-- END COMMAND --".
+
+In newer version of AMI, version 2.x.x, there is special header "Output: " that will contain command output as strings separated by new line ("\n").
+
+_libamip_ is can treat both cases. When command output response is received, _libamip_ will put output in "Output" header. Does not metter which version of AMI is used.
+
+```C
+AMIPack *pack = amiparse_pack (str_pack);
+if (AMI_RESPONSE == pack->type) {
+  struct str *header_val = amiheader_value(pack, Output);
+  if (header_val != NULL) 
+    printf("Output: %.*s", header_val->len, header_val->buf);
+}
+```
